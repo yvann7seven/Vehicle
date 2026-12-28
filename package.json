@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "vehicle:build": "tsc src/vehicle.ts --target ES2020 --module commonjs --outDir dist --strict --skipLibCheck",
+    "vehicle": "npm run vehicle:build && node dist/vehicle.js"
   },
   "dependencies": {
     "next": "16.5.3",
